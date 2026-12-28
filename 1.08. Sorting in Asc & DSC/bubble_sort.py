@@ -1,0 +1,15 @@
+numbers = [int(x) for x in input("Enter numbers: ").split()]
+
+for i in range(len(numbers)):
+    for j in range(len(numbers)-1):
+        if numbers[j] > numbers[j+1]:
+            numbers[j], numbers[j+1] = numbers[j+1], numbers[j]
+
+print(f"Ascending Order: {numbers}")
+
+for i in range(len(numbers)):
+    for j in range(len(numbers)-1):
+        if numbers[j] < numbers[j+1]:
+            numbers[j], numbers[j+1] = numbers[j+1], numbers[j]
+
+print(f"Descending Order: {numbers}")
